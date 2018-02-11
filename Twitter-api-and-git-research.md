@@ -11,3 +11,9 @@ After watching these two I was able to perform git commands easily and ofcourse 
 
 ## About Twiter Api
 
+First i have searched information about what is an rest api. When i got the logic of it i started to read twitter api docs. It seems you can do anything with twitter api. Like sending tweets. Or searching tweet histories for getting large amount of information. Possibilities seems limitles. Before start typing any code i have decided to use the api and see if it is working or not? Using //apps.twitter.com i have created my tookens. And created a post request using post man to send a tweet. And yeey. This is my very first tweet ever in twitter history and it  has made by twitter api which is supper nice.
+
+For my first tweet ever check it out:
+[https://twitter.com/macukadam](first tweet)
+
+ 
