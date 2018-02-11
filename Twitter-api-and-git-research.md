@@ -7,7 +7,7 @@ First of all i have found an amaizing youtube tutorial which shows git commands 
 And the other spectacular youtube tutorial which explains the git workflow in detail.
 [GIT Workflow - Georgia Tech - Software Development Process](https://www.youtube.com/watch?v=3a2x1iJFJWc)
 
-After watching these two I was able to perform git commands on command line easily and ofcourse understand what i do in the proccess.
+After watching these two I was able to perform git commands easily and ofcourse understand what i do in the proccess.
 
 ## About Twiter Api
 
