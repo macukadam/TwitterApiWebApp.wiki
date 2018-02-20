@@ -6,15 +6,15 @@ DB stands for database.
 ## 1.3 INTENDED AUDIENCE AND READING SUGGESTIONS
 This project is designed as a class activity which may lead a bigger research in future. Anybody interested in the topic are welcome to read and contribute.
 ## 1.4 PROJECT SCOPE
-This projects scope is huge. But for beginning and simplicity first I limited it just for detection of earthquakes. This means the application should listen for tweets which are or can be related to Earthquakes and also should try to detect the location for the tweet. Density of tweets in an area is a deciding factor to detect the location for earthquake. The aim is to determine as fast as possible and sending notifications for each registered user. (Maybe only the users which close to detected area of earthquake)
+This projects scope is huge. But for beginning and simplicity first I limited it just for detection of earthquakes. This means the application should listen for tweets which are or can be related to Earthquakes and also should try to detect the location for the tweet. Density of tweets in an area is a deciding factor to detect the location for earthquake. The aim is to determine the event as fast as possible and sending notifications for each registered user. (Maybe only the users which close to detected area of earthquake)
 ## 1.5 REFERENCES
 I strongly suggest you to read this official twitter blogpost below.
 [How the USGS uses Twitter data to track earthquakes](https://blog.twitter.com/official/en_us/a/2015/usgs-twitter-data-earthquake-detection.html)
 
 # 2. OVERALL DESCRIPTION
 ## 2.1 PRODUCT PERSPECTIVE
-There should be a database which records for tweets about earthquakes which should record data for further researches. When a detected earthquake has also officially verified by an institute like Kandilli Rashatanesi or USGS (United States Geological Survey) we can assume that our system is working well.
-And we are going to store user information for our application. We may inform them with a notification to their phones. If there are no internet we can also send a SMS to users which informs them about earthquake. We also need to store phone number of our registered users.
+There should be a database which records tweets about earthquakes. When a detected earthquake has also officially verified by an institute like Kandilli Rashatanesi or USGS (United States Geological Survey) we can assume that our system is working well.
+And i am going to store user information for our application. I may inform them with a notification to their phones. If there are no internet we can also send a SMS to users which informs them about earthquake. I also need to store phone number of our registered users.
 For tweets:
 -Tweet content:
 It should contain whole tweet which has some keywords about Earthquake.
@@ -49,17 +49,21 @@ The earthquake detection is the highest priority for this system and it is also 
 ## 3.2 STIMULUS/RESPONSE SEQUENCES
 Twitter api related:
 -Listen earthquake related twits
--Create earthquake notification
--Send notification to the users which following the location information
--Store information about tweets
+-Send those tweets to database
 Application related:
+-Detect the earthquake
+-Create earthquake notification
+-Send notification to the users which are following the location information
+-Store information about tweets
 -Create user
 -Store user information to db
 -Let user select destinations to listen
--Notify when earthquake notification catched
+-Notify when earthquake got caught
 ## 3.3 FUNCTIONAL REQUIREMENTS
-## DATABASE: A database is a collection of information that is organized so that it can be easily accessed, managed and updated.
-### CLIENT/SERVER SYSTEM: The term client/server refers primarily to an architecture or logical division of responsibilities, the client is the application (also known as the front-end), and the server is the DBMS (also known as the back-end). A client/server system is a distributed system in which, ▪ Some sites are client sites and others are server sites. ▪ All the data resides at the server sites. ▪ All applications execute at the client sites.
+## DATABASE: 
+A database is a collection of information that is organized so that it can be easily accessed, managed and updated.
+## CLIENT/SERVER SYSTEM: 
+The term client/server refers primarily to an architecture or logical division of responsibilities, the client is the application (also known as the front-end), and the server is the DBMS (also known as the back-end). A client/server system is a distributed system in which, some sites are client sites and others are server sites. All the data resides at the server sites. All applications execute at the client sites.
 
 # 4. EXTERNAL INTERFACE REQUIREMENTS
 ## 4.1 USER INTERFACES
@@ -71,7 +75,6 @@ Application related:
 ## 4.3 SOFTWARE INTERFACES
 -
 ## 4.4 COMMUNICATION INTERFACES
-This project shall support all types of web browsers.
+This project shall support all types of web browsers. And also it has to be mobile compatible.
 # 5. NONFUNCTIONAL REQUIREMENTS
 This part will be updated
-Software used Description Backend Phyton/Django Database MySql Frontend Vue.js
