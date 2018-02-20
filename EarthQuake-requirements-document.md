@@ -21,7 +21,7 @@ It should contain whole tweet which has some keywords about Earthquake.
 -Owner of tweet:
 It should contain name of the owner
 -Location of the tweet:
-It should try to locate and store where is the twit coming from.
+It should try to locate and store where is the tweet coming from.
 -IsVertified:
 Vertification should be stored true if the tweet is officially verified.
 For users:
@@ -48,7 +48,7 @@ User can select other places to listen. Not now but in further development cycle
 The earthquake detection is the highest priority for this system and it is also the hardest part to achieve. And after detecting correctly notifying users is an issue. And also creating an user account.
 ## 3.2 STIMULUS/RESPONSE SEQUENCES
 Twitter api related:
--Listen earthquake related twits
+-Listen earthquake related tweets
 -Send those tweets to database
 Application related:
 -Detect the earthquake
