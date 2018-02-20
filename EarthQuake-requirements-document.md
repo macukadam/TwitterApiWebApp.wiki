@@ -72,9 +72,7 @@ The term client/server refers primarily to an architecture or logical division o
 ## 4.2 HARDWARE INTERFACES
 -Mac
 -A modern browser
-## 4.3 SOFTWARE INTERFACES
--
-## 4.4 COMMUNICATION INTERFACES
+## 4.3 COMMUNICATION INTERFACES
 This project shall support all types of web browsers. And also it has to be mobile compatible.
 # 5. NONFUNCTIONAL REQUIREMENTS
 This part will be updated
