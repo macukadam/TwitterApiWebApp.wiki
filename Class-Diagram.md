@@ -1,0 +1,1 @@
+![Class Diagram](https://image.ibb.co/hsds9H/myapp_models.png)
