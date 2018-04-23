@@ -2,7 +2,7 @@
 
 ![earthquakedetection](https://image.ibb.co/by83Gx/Eq_Detection.png)
 
-# Password Eeset SD
+# Password Reset SD
 ![passwordreset](https://image.ibb.co/itFTic/Password_Reset.png)
 
 # User Login SD
